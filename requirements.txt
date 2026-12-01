@@ -1,0 +1,6 @@
+streamlit
+tensorflow
+ultralytics
+opencv-python
+numpy
+pillow
