@@ -33,6 +33,12 @@ Dataset: Kaggle **"Drone vs Bird"** image dataset (`/kaggle/input/drone-vs-bird`
 
 Transfer learning beats the from-scratch CNN by roughly 17 points of validation accuracy, which is why the app uses MobileNetV2.
 
+<p align="center">
+  <img src="assets/dataset_samples.png" width="45%" alt="Dataset samples"/>
+  <img src="assets/mobilenetv2_training_curves.png" width="53%" alt="MobileNetV2 training curves"/>
+</p>
+<p align="center"><sub>Left: dataset samples. Right: MobileNetV2 training and validation accuracy and loss (from the notebook output).</sub></p>
+
 ## Streamlit app
 
 Three modes: **image upload**, **video file** (with frame skipping) and **real-time webcam**. Sidebar controls set the YOLO confidence, the classifier threshold, flying-object filtering and the whole-image fallback.
