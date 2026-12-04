@@ -72,6 +72,6 @@ On first run the app downloads the trained classifier (`birds_vs_drones_mobilene
 ## Authors
 
 **Ahmed Ashraf AbdelTawab** (with **Nouran Mahmoud** on the MobileNetV2 notebook)
-[LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-aa00b5304) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
+[LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-ai) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
 
 MIT License.
